@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "Violet Library — Find your next story",
@@ -184,7 +185,7 @@ export default function Home() {
         <div><strong>Book reserved!</strong><span>Pick it up at the library.</span></div>
       </div>
 
-      <script src="/book-manager.js" defer></script>
+      <Script src="/book-manager.js" strategy="afterInteractive" />
     </main>
   );
 }
